@@ -1,0 +1,6 @@
+mbhm_dataset/analyse/
+mbhm_dataset/corpus.json
+mbhm_dataset/*.hdf5
+mbhm_dataset/*.parquet
+mbhm_dataset/*.sqlite
+mbhm_dataset/demo_data_副本.json
